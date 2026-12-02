@@ -1,93 +1,108 @@
-# sdv-sig-Bharat
+# sdv-sig-barat-samanvaya
 
 
+## Special Interest Groups
 
-## Getting started
+Eclipse Working Group Special Interest Groups (SIGs) provide a flexible collaborative structure allowing Eclipse members to collaborate around a particular topic or domain within a broader working group. SIGs help bring like-minded working group members together to explore common interests within the scope of the working group. The goal of SIGs is to enable members to share expertise, discovery, best practices and thought leadership.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+SIG membership is open to all membership levels of a Working Group. Committer, Supporter and Guest Members of a Working Group may join a SIG of a working group if the scope of the SIG permits these classes of membership to do so. However, neither Committer, Guest or Supporter Members have voting rights nor do they count towards quorum. Further, Committer, Supporter and Guest Members do not count towards the requirement for three or more member organizations participating in the SIG at all times.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+As an organizing model, and consistent with the working group process itself, SIG members can influence Eclipse projects by engaging in open source processes and/or becoming or supporting committers or contributors on existing projects within the purview of the working group.
 
-## Add your files
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+## Special Interest Groups and Community Engagement
 
-```
-cd existing_repo
-git remote add origin https://gitlab.eclipse.org/eclipse-wg/sdv-wg/sdv-sig-bharat.git
-git branch -M main
-git push -uf origin main
-```
+While SIG membership is based on working group membership, SIGs are also a collaboration of the willing and thus community is welcome and community engagement is encouraged.
 
-## Integrate with your tools
+## General Goals
+At a high level, SIGs are formed within a Working Group to:
 
-* [Set up project integrations](https://gitlab.eclipse.org/eclipse-wg/sdv-wg/sdv-sig-bharat/-/settings/integrations)
+* Facilitate collaboration and cooperation between members of a working group around a specific scope
+* Drive innovation within the ecosystem
+* Accelerate technical advancements
+* Strengthen and diversify the ecosystem by identifying and filling gaps in a specific project portfolio
+* Grow the community
+* Attract complementary communities to the ecosystem
+* Increase Working Group membership
+* Promote and support a specific subset of open source projects and specifications under the purview of the working group
+* Create a pathway to deeper participation and value of membership for all Working Group members at all levels
+* All goals must be aligned with and be a focused subset of the overall working group’s goals
 
-## Collaborate with your team
+## Operating Model
+The operating model is lightweight, meaning that it should take minimal intervention from Eclipse Foundation staff; rather, a SIG is operated self-sufficiently, and is managed by the SIG members themselves. Like working groups, it is incumbent that:
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+* any working group member may join and the barrier to participation should be low
+* agendas and minutes of all meetings be made public
+* the SIG adhere to the policies of the Eclipse Foundation, including Antitrust, Intellectual Property, Code of Conduct, as outlined in working group charters and the Working Group Process
 
-## Test and Deploy
+## SIG Formation, Leadership and Membership Composition
+A SIG can be proposed by any member of the working group.The Steering committee must approve the creation of a SIG.
 
-Use the built-in continuous integration in GitLab.
+The SIG must be proposed via the general mailing list of the Working Group for a minimum 14 day period. The proposal must include a description of the goals of the SIG, and how to participate.
+* The SIG proposal has one or more designated Special Interest Group Lead(s) (SIGL).
+* The scope of the SIG must be consistent with the scope of the working group charter.
+* The SIG must have at all times three or more member organizations participating.
+* The working group’s Steering Committee must approve the formal creation of the SIG.
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+## Membership
+Working Group members of SIGs have privileges:
 
-***
+* Leadership Role (aka Chair)
+* first class citizens at meetings (sets agenda, creates content, makes recommendations)
+* holds formal voting rights
+* ability to create artifacts* on behalf of the SIG
+* may make recommendations to the steering committee on behalf of the SIG
+* may provide SIG status/reports at member meetings
+* member logo associated with the SIG on web presence
 
-# Editing this README
+* note: formal artifact development belongs in Eclipse projects where project governance applies not in a special interest group.
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## Leadership
+Each SIG must have one or more designated SIGL. The SIGL must ensure that the Special Interest Group;
 
-## Suggestions for a good README
+* operates effectively by guiding the overall direction and by removing obstacles, solving problems, and resolving conflicts;
+* operates using open source rules of engagement of transparency and open participation; and* 
+* conforms to the Eclipse Foundation Intellectual Property and Antitrust Policies and associated processes specifically;
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+## SIG Lead
+Lead
 
-## Name
-Choose a self-explaining name for your project.
+The primary functions of a Lead are administrative, including:
+* Collecting and compiling topics for the meetings, and sharing the agenda beforehand
+* Leading meetings of the SIG
+* Ensuring that meeting minutes are published to the Working Group’s general mailing list
+* Ensuring follow-up actions are tracked and resolved
+* Liaise with the Working Group and ensure regular communications takes place
+* Liaise with the Working Group Steering Committee and produce a succinct annual report of the SIG’s activities
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## Governance
+* SIGs operate as a non-governing body of the Working Group and inherit and adhere to the Working Group Charter
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+* Each Participating Member will designate an employee, consultant, director, officer, or agent (a “Participant Representative”) to represent them in the Special Interest Group. Each Member is further welcome to designate other employees, consultants, directors, officers, or agents that may participate in the initiatives and activities of the Special Interest Group (“Participants”).
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+* Special Interest Groups may hold meetings, provided that those meetings are open to all Participating Members, that an agenda for each meeting is published in advance, and that minutes of the meeting are published on the Working Group’s mailing list in a timely fashion. SIG Members may determine the openness of SIG meetings. Community members are welcome to participate in all meetings. However, only Members are granted voting privileges when a topic necessitates a formal vote rather than general consensus. Meetings may be open to all, or held as closed sessions when deemed necessary.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+* The governance structure for Special Interest Groups is intentionally informal, with most actions taken by the Interest Group being done so collegially by Participants and based on lazy consensus. However, at any time a Special Interest Group wishes to formalize a decision, such a decision is to be taken by a vote of the Participant Representatives1, excluding Participant Representatives of Associate Members2, of the Special Interest Group (the “Eligible Voters”). A vote of the Interest Group may be taken at any meeting provided that: a) notice of the vote is included on the agenda in advance, and b) at least half of the Eligible Voters are represented. All votes require a simple majority to pass; that is, the number of votes cast in favor must be greater than the number of votes cast against. Note that abstentions, while permitted, are not counted in the determination of the outcome of the vote.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+* Exceptions and disputes are handled by the Working Group Steering Committee with Eclipse Foundation Staff assistance.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+More Information can be found https://www.eclipse.org/collaborations/working-groups/operations/#special-interest-groups
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+## Guiding Principles
+Special Groups must operate in an open and transparent manner.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+* Open - Everyone participates with the same rules; there are no rules to exclude any potential collaborators which include, of course, direct competitors in the marketplace.
+* Transparent - Minutes, plans, and other artifacts are open and easily accessible to all.
+* Special Interest Groups, like all communities associated with the Eclipse Foundation, must operate in adherence to the Eclipse Foundation’s Code of Conduct.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+## Materials
+Special Interest Groups must produce agendas and minutes for all meetings. SIGs may, at their discretion, produce artifacts such as documents, whitepapers, architectures, blueprints, diagrams, presentations, and the like; however, SIGs must not develop software, software documentation, or specifications.
 
 ## License
-For open source projects, say how it is licensed.
+See License File.  Special Interest Group content is subject to the CC by 4.0 International License.
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+## Public Mailing List
+sdv-wg@eclipse.org
+
+Interested in Joining or have questions about Eclipse Industry collaborations?
+Please contact us collaborations@eclipse-foundation.org
